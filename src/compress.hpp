@@ -49,7 +49,6 @@ void print(Node* root, string code, unordered_map<char, string>& huffmanCode) {
 
 //create the huffman tree and generate the huffman codes
 Node* tree(string text, unordered_map<char, string>& huffmanCode) {
-
     unordered_map<char, int> frequency;
     for (char v : text) {
         frequency[v]++;
