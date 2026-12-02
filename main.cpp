@@ -1,7 +1,13 @@
 #include <iostream>
-
-#include "src/factorial.hpp"
+#include <unordered_map>
+using namespace std;
+#include "src/compress.hpp"
 
 int main() {
-  std::cout << "The factorial of 5 is " << factorial(5) << std::endl;
+
+string text = "Hello World";
+unordered_map<char, string> huffmanCode;
+
+tree(text, huffmanCode);
+
 }
